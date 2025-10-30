@@ -1,0 +1,77 @@
+/*=== Retro Tic Tac Toe CSS ===*/
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/*=== Base layout ===*/
+body {
+    background: radial-gradient(circle, #000 60%, #111 100%);
+    color: #off;
+    font-family: 'Press Start 2P', monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+    margin: 0;
+    user-select: none;  
+
+}
+
+/*=== Title ===*/
+h1 {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+}
+
+/*=== Game board ===*/
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #0ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #0ff;
+}
+
+/*=== Cell hover effect ===*/
+.cell:hover {
+    background: rgba(0, 255, 255, 0.1);
+    box-shadow: 0 0 15px #0ff;
+}
+
+/*=== Status text ===*/
+.status {
+    margin-top: 20px;
+    font-size: 0.8rem;
+}   
+
+/*=== Reset button ===*/
+button {
+    margin-top: 20px;
+    background: transparent;
+    border: 2px solid #0ff;
+    color: #0ff;
+    padding: 10px 20px;
+    font-family: 'Press Start 2P', monospace;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 5px #0ff;
+}   
+
+button:hover {
+    background: #0ff;
+    color:#000
+    box-shadow: 0 0 15px #0ff;
+}
+
